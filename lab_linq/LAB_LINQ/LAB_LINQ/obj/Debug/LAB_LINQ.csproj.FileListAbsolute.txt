@@ -1,0 +1,10 @@
+C:\Users\student.MP1-08\Downloads\lab_linq\LAB_LINQ\LAB_LINQ\bin\Debug\LAB_LINQ.exe.config
+C:\Users\student.MP1-08\Downloads\lab_linq\LAB_LINQ\LAB_LINQ\bin\Debug\LAB_LINQ.exe
+C:\Users\student.MP1-08\Downloads\lab_linq\LAB_LINQ\LAB_LINQ\bin\Debug\LAB_LINQ.pdb
+C:\Users\student.MP1-08\Downloads\lab_linq\LAB_LINQ\LAB_LINQ\obj\Debug\LAB_LINQ.csproj.AssemblyReference.cache
+C:\Users\student.MP1-08\Downloads\lab_linq\LAB_LINQ\LAB_LINQ\obj\Debug\LAB_LINQ.Form1.resources
+C:\Users\student.MP1-08\Downloads\lab_linq\LAB_LINQ\LAB_LINQ\obj\Debug\LAB_LINQ.Properties.Resources.resources
+C:\Users\student.MP1-08\Downloads\lab_linq\LAB_LINQ\LAB_LINQ\obj\Debug\LAB_LINQ.csproj.GenerateResource.cache
+C:\Users\student.MP1-08\Downloads\lab_linq\LAB_LINQ\LAB_LINQ\obj\Debug\LAB_LINQ.csproj.CoreCompileInputs.cache
+C:\Users\student.MP1-08\Downloads\lab_linq\LAB_LINQ\LAB_LINQ\obj\Debug\LAB_LINQ.exe
+C:\Users\student.MP1-08\Downloads\lab_linq\LAB_LINQ\LAB_LINQ\obj\Debug\LAB_LINQ.pdb
